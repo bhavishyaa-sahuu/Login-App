@@ -199,13 +199,13 @@ function ResultItem({ onClick, primary, secondary, avatar, initials }: any) {
       className="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-white/5 transition-colors text-left group"
     >
       {initials ? (
-        <div className="w-8 h-8 rounded-lg flex-shrink-0 flex items-center justify-center text-xs font-bold text-[#001133] overflow-hidden"
-          style={{ background: 'linear-gradient(135deg, #FFE264, #F2A900)' }}>
+        <div className="w-8 h-8 rounded-lg flex-shrink-0 flex items-center justify-center text-xs font-bold text-white overflow-hidden"
+          style={{ background: 'linear-gradient(135deg, #A78BFA, #7C3AED)' }}>
           {avatar ? <img src={avatar} alt="" className="w-full h-full object-cover" /> : initials}
         </div>
       ) : (
         <div className="w-8 h-8 rounded-lg flex-shrink-0"
-          style={{ background: 'rgba(48, 127, 226, 0.15)' }} />
+          style={{ background: 'rgba(139, 92, 246, 0.15)' }} />
       )}
       <div className="flex-1 min-w-0">
         <p className="text-sm font-medium text-white/80 truncate">{primary}</p>

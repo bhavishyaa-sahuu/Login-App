@@ -14,10 +14,10 @@ const EVENT_ICONS: Record<string, any> = {
 
 const EVENT_COLORS: Record<string, string> = {
   joined: '#38BDF8',
-  promotion: '#FFE264',
-  department_change: '#307FE2',
+  promotion: '#34D399',
+  department_change: '#60A5FA',
   document_added: '#94a3b8',
-  default: '#F2A900',
+  default: '#8B5CF6',
 }
 
 interface EmployeeTimelineProps {

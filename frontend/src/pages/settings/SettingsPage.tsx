@@ -156,21 +156,21 @@ export default function SettingsPage() {
                   onClick={() => setTheme('Vantage Dark')}
                   className={cn(
                     'p-5 rounded-2xl text-left border transition-all duration-300 relative overflow-hidden flex flex-col justify-between h-40',
-                    theme === 'Vantage Dark' ? 'border-amber-400 shadow-lg glow' : 'border-white/5 hover:border-white/20'
+                    theme === 'Vantage Dark' ? 'border-violet-400 shadow-lg glow' : 'border-white/5 hover:border-white/20'
                   )}
-                  style={{ background: 'linear-gradient(135deg, #00205B 0%, #001133 100%)' }}
+                  style={{ background: 'linear-gradient(135deg, #1E1B4B 0%, #0F0A2A 100%)' }}
                 >
                   <div className="flex items-center justify-between w-full">
                     <span className="text-sm font-semibold text-white">Vantage Dark</span>
                     {theme === 'Vantage Dark' && (
-                      <span className="bg-amber-400/20 text-amber-300 text-[10px] font-bold px-2 py-0.5 rounded-full border border-amber-400/30">Active</span>
+                      <span className="bg-violet-400/20 text-violet-300 text-[10px] font-bold px-2 py-0.5 rounded-full border border-violet-400/30">Active</span>
                     )}
                   </div>
                   <div className="space-y-2 opacity-80 w-full">
                     <div className="h-2 w-12 rounded bg-white/20" />
                     <div className="h-5 w-full rounded bg-white/5 border border-white/10" />
                     <div className="flex gap-2">
-                      <div className="h-5 w-16 rounded bg-gradient-to-r from-amber-300 to-amber-500" />
+                      <div className="h-5 w-16 rounded bg-gradient-to-r from-violet-400 to-violet-600" />
                       <div className="h-5 w-10 rounded bg-white/10" />
                     </div>
                   </div>
@@ -181,22 +181,22 @@ export default function SettingsPage() {
                   onClick={() => setTheme('Vantage Light')}
                   className={cn(
                     'p-5 rounded-2xl text-left border transition-all duration-300 relative overflow-hidden flex flex-col justify-between h-40',
-                    theme === 'Vantage Light' ? 'border-amber-500 shadow-md' : 'border-white/5 hover:border-white/20'
+                    theme === 'Vantage Light' ? 'border-violet-500 shadow-md' : 'border-white/5 hover:border-white/20'
                   )}
-                  style={{ background: '#F8FAFC' }}
+                  style={{ background: '#F5F3FF' }}
                 >
                   <div className="flex items-center justify-between w-full">
-                    <span className="text-sm font-semibold" style={{ color: '#091E42' }}>Vantage Light</span>
+                    <span className="text-sm font-semibold" style={{ color: '#1E1B4B' }}>Vantage Light</span>
                     {theme === 'Vantage Light' && (
-                      <span className="bg-amber-500/20 text-amber-600 text-[10px] font-bold px-2 py-0.5 rounded-full border border-amber-500/30">Active</span>
+                      <span className="bg-violet-500/20 text-violet-600 text-[10px] font-bold px-2 py-0.5 rounded-full border border-violet-500/30">Active</span>
                     )}
                   </div>
                   <div className="space-y-2 opacity-80 w-full">
-                    <div className="h-2 w-12 rounded" style={{ backgroundColor: 'rgba(9, 30, 66, 0.2)' }} />
-                    <div className="h-5 w-full rounded border" style={{ backgroundColor: '#ffffff', borderColor: 'rgba(9, 30, 66, 0.1)' }} />
+                    <div className="h-2 w-12 rounded" style={{ backgroundColor: 'rgba(30, 27, 75, 0.2)' }} />
+                    <div className="h-5 w-full rounded border" style={{ backgroundColor: '#ffffff', borderColor: 'rgba(30, 27, 75, 0.1)' }} />
                     <div className="flex gap-2">
-                      <div className="h-5 w-16 rounded bg-gradient-to-r from-amber-300 to-amber-500" />
-                      <div className="h-5 w-10 rounded" style={{ backgroundColor: 'rgba(9, 30, 66, 0.05)' }} />
+                      <div className="h-5 w-16 rounded bg-gradient-to-r from-violet-400 to-violet-600" />
+                      <div className="h-5 w-10 rounded" style={{ backgroundColor: 'rgba(30, 27, 75, 0.05)' }} />
                     </div>
                   </div>
                 </button>

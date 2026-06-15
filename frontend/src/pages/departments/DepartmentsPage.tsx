@@ -96,7 +96,7 @@ export default function DepartmentsPage() {
                   <>
                     <button onClick={() => setEditDept(dept)}
                       className="p-1.5 rounded-lg hover:bg-white/5 transition-colors">
-                      <Edit size={14} className="text-amber-300" />
+                      <Edit size={14} className="text-violet-300" />
                     </button>
                     <button onClick={() => setDeleteTarget(dept)}
                       className="p-1.5 rounded-lg hover:bg-red-500/10 transition-colors">
@@ -109,11 +109,11 @@ export default function DepartmentsPage() {
               <div className="flex items-start gap-4 mb-4">
                 <div className="w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0"
                   style={{ background: 'linear-gradient(135deg, rgba(79,70,229,0.2), rgba(124,58,237,0.2))' }}>
-                  <Building2 size={20} className="text-amber-300" />
+                  <Building2 size={20} className="text-violet-300" />
                 </div>
                 <div>
                   <h3 className="font-semibold text-white/85">{dept.name}</h3>
-                  <span className="text-xs font-mono text-amber-300">{dept.code}</span>
+                  <span className="text-xs font-mono text-violet-300">{dept.code}</span>
                 </div>
               </div>
 

@@ -46,7 +46,7 @@ import { useAuth } from '../../store/auth.store';
 import { formatDate, formatRelativeDate, cn } from '../../utils';
 import { toast } from 'sonner';
 
-const CHART_COLORS = ['#307FE2', '#F2A900', '#003087', '#FFE264', '#00205B', '#94a3b8'];
+const CHART_COLORS = ['#8B5CF6', '#34D399', '#4F46E5', '#60A5FA', '#A78BFA', '#94a3b8'];
 
 const fallbackGrowth = [
   { month: 'Jan', count: 12 },
@@ -72,10 +72,10 @@ const fallbackLeaves = [
 ];
 
 const teamContacts = [
-  { name: 'Daniel Craig', role: 'People Ops', accent: '#FFE264' },
-  { name: 'Kara Morton', role: 'Talent Lead', accent: '#307FE2' },
-  { name: 'Nathan Donovan', role: 'Workforce Admin', accent: '#F2A900', active: true },
-  { name: 'Elisabeth Mayne', role: 'Compliance', accent: '#003087' },
+  { name: 'Daniel Craig', role: 'People Ops', accent: '#34D399' },
+  { name: 'Kara Morton', role: 'Talent Lead', accent: '#60A5FA' },
+  { name: 'Nathan Donovan', role: 'Workforce Admin', accent: '#8B5CF6', active: true },
+  { name: 'Elisabeth Mayne', role: 'Compliance', accent: '#4F46E5' },
 ];
 
 function MetricCard({ title, value, trend, tone, icon: Icon, note }: any) {
@@ -98,8 +98,8 @@ function MetricCard({ title, value, trend, tone, icon: Icon, note }: any) {
         </div>
       </div>
       <div className="mt-4 flex items-center gap-1.5 text-xs">
-        {positive ? <TrendingUp size={13} className="text-sky-300" /> : <TrendingDown size={13} className="text-red-400" />}
-        <span className={positive ? 'text-sky-300' : 'text-red-400'}>{Math.abs(trend)}%</span>
+        {positive ? <TrendingUp size={13} className="text-emerald-400" /> : <TrendingDown size={13} className="text-red-400" />}
+        <span className={positive ? 'text-emerald-400' : 'text-red-400'}>{Math.abs(trend)}%</span>
         <span className="text-white/30">{note}</span>
       </div>
     </motion.div>
@@ -131,7 +131,7 @@ const getNotifStyle = (type: string) => {
       return 'bg-sky-500/12 text-sky-400';
     case 'leave_applied':
     case 'leave_request':
-      return 'bg-amber-500/12 text-amber-400';
+      return 'bg-violet-500/12 text-violet-400';
     case 'leave_rejected':
       return 'bg-red-500/12 text-red-400';
     case 'document_uploaded':
@@ -313,7 +313,7 @@ function EmployeeDashboard() {
               "h-8 w-8 rounded-xl flex items-center justify-center border",
               todayStatus?.clock_out ? "bg-red-500/10 border-red-500/20 text-red-400" :
               todayStatus?.clock_in ? "bg-emerald-500/10 border-emerald-500/20 text-emerald-400" :
-              "bg-amber-500/10 border-amber-500/20 text-amber-400"
+              "bg-violet-500/10 border-violet-500/20 text-violet-400"
             )}>
               <Clock size={16} />
             </div>
@@ -325,7 +325,7 @@ function EmployeeDashboard() {
               <button
                 disabled={clockInMutation.isPending}
                 onClick={() => clockInMutation.mutate()}
-                className="w-full flex items-center justify-center gap-2 px-3 py-2 bg-gradient-to-r from-amber-300 to-amber-500 text-midnight text-xs font-bold rounded-xl shadow-[0_4px_16px_rgba(242,169,0,0.2)] hover:scale-[1.02] active:scale-[0.98] transition-all disabled:opacity-50"
+                className="w-full flex items-center justify-center gap-2 px-3 py-2 bg-gradient-to-r from-violet-400 to-violet-600 text-white text-xs font-bold rounded-xl shadow-[0_4px_16px_rgba(139,92,246,0.25)] hover:scale-[1.02] active:scale-[0.98] transition-all disabled:opacity-50"
               >
                 <Play size={12} fill="currentColor" /> Clock In
               </button>
@@ -380,7 +380,7 @@ function EmployeeDashboard() {
                 {leaveBalances?.length ? Math.max(0, (leaveBalances[0].allocated ?? leaveBalances[0].allocatedDays ?? 0) - (leaveBalances[0].used ?? leaveBalances[0].usedDays ?? 0)) : '0'} Days
               </h3>
             </div>
-            <div className="h-8 w-8 rounded-xl bg-amber-500/10 border border-amber-500/20 text-sun flex items-center justify-center">
+            <div className="h-8 w-8 rounded-xl bg-violet-500/10 border border-violet-500/20 text-sun flex items-center justify-center">
               <Calendar size={16} />
             </div>
           </div>
@@ -447,7 +447,7 @@ function EmployeeDashboard() {
                     </div>
                     <div className="flex items-center gap-2">
                       <span className="text-[10px] text-white/35 font-medium">{formatRelativeDate(req.date)}</span>
-                      <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-500/12 text-sun border border-amber-500/20 capitalize">
+                      <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-violet-500/12 text-sun border border-violet-500/20 capitalize">
                         {req.status}
                       </span>
                     </div>
@@ -610,10 +610,10 @@ function AdminDashboard() {
               Array.from({ length: 4 }).map((_, index) => <div key={index} className="loading-pulse h-32 rounded-lg" />)
             ) : (
               <>
-                <MetricCard title="Total employees" value={employeeTotal} trend={12} note="vs last month" tone="#307FE2" icon={Users} />
-                <MetricCard title="Active staff" value={activeEmployees} trend={8} note="available now" tone="#FFE264" icon={CheckCircle2} />
-                <MetricCard title="Pending leaves" value={Number(stats.pendingLeaves || 0)} trend={-4} note="needs review" tone="#F2A900" icon={Calendar} />
-                <MetricCard title="Verified profiles" value={`${activeRate}%`} trend={2} note="overall progress" tone="#003087" icon={BadgeCheck} />
+                <MetricCard title="Total employees" value={employeeTotal} trend={12} note="vs last month" tone="#8B5CF6" icon={Users} />
+                <MetricCard title="Active staff" value={activeEmployees} trend={8} note="available now" tone="#34D399" icon={CheckCircle2} />
+                <MetricCard title="Pending leaves" value={Number(stats.pendingLeaves || 0)} trend={-4} note="needs review" tone="#60A5FA" icon={Calendar} />
+                <MetricCard title="Verified profiles" value={`${activeRate}%`} trend={2} note="overall progress" tone="#4F46E5" icon={BadgeCheck} />
               </>
             )}
           </div>
@@ -629,15 +629,15 @@ function AdminDashboard() {
                     <AreaChart data={growth.length ? growth : fallbackGrowth} margin={{ left: -20, right: 10 }}>
                       <defs>
                         <linearGradient id="growthGrad" x1="0" y1="0" x2="0" y2="1">
-                          <stop offset="5%" stopColor="#307FE2" stopOpacity={0.2} />
-                          <stop offset="95%" stopColor="#307FE2" stopOpacity={0} />
+                          <stop offset="5%" stopColor="#8B5CF6" stopOpacity={0.2} />
+                          <stop offset="95%" stopColor="#8B5CF6" stopOpacity={0} />
                         </linearGradient>
                       </defs>
                       <CartesianGrid strokeDasharray="3 3" stroke="rgba(255,255,255,0.04)" />
                       <XAxis dataKey="month" tick={{ fill: 'rgba(255,255,255,0.3)', fontSize: 10 }} stroke="rgba(255,255,255,0.06)" />
                       <YAxis tick={{ fill: 'rgba(255,255,255,0.3)', fontSize: 10 }} stroke="rgba(255,255,255,0.06)" />
                       <Tooltip content={<CustomTooltip />} />
-                      <Area type="monotone" dataKey="count" name="Staff Count" stroke="#307FE2" strokeWidth={2} fillOpacity={1} fill="url(#growthGrad)" />
+                      <Area type="monotone" dataKey="count" name="Staff Count" stroke="#8B5CF6" strokeWidth={2} fillOpacity={1} fill="url(#growthGrad)" />
                     </AreaChart>
                   </ResponsiveContainer>
                 )}
@@ -685,8 +685,8 @@ function AdminDashboard() {
                       <XAxis dataKey="month" tick={{ fill: 'rgba(255,255,255,0.3)', fontSize: 10 }} stroke="rgba(255,255,255,0.06)" />
                       <YAxis tick={{ fill: 'rgba(255,255,255,0.3)', fontSize: 10 }} stroke="rgba(255,255,255,0.06)" />
                       <Tooltip content={<CustomTooltip />} />
-                      <Bar dataKey="approved" name="Approved" fill="#307FE2" radius={[3, 3, 0, 0]} stackId="leavesStack" />
-                      <Bar dataKey="pending" name="Pending" fill="#F2A900" radius={[3, 3, 0, 0]} stackId="leavesStack" />
+                      <Bar dataKey="approved" name="Approved" fill="#8B5CF6" radius={[3, 3, 0, 0]} stackId="leavesStack" />
+                      <Bar dataKey="pending" name="Pending" fill="#34D399" radius={[3, 3, 0, 0]} stackId="leavesStack" />
                       <Bar dataKey="rejected" name="Rejected" fill="#94a3b8" radius={[3, 3, 0, 0]} stackId="leavesStack" />
                     </BarChart>
                   </ResponsiveContainer>
@@ -741,12 +741,12 @@ function AdminDashboard() {
               {teamContacts.map((contact) => (
                 <div
                   key={contact.name}
-                  className={contact.active ? 'flex items-center gap-3 rounded-md bg-gradient-to-r from-accent to-sun px-2.5 py-2 text-midnight font-bold shadow-[0_4px_12px_rgba(242,169,0,0.15)]' : 'flex items-center gap-3 rounded-md px-2.5 py-2 text-white/62 hover:bg-white/5'}
+                  className={contact.active ? 'flex items-center gap-3 rounded-md bg-gradient-to-r from-violet-500 to-violet-700 px-2.5 py-2 text-white font-bold shadow-[0_4px_12px_rgba(139,92,246,0.2)]' : 'flex items-center gap-3 rounded-md px-2.5 py-2 text-white/62 hover:bg-white/5'}
                 >
                   <span className="h-7 w-7 rounded-full" style={{ background: contact.accent }} />
                   <div className="min-w-0 flex-1">
                     <p className="truncate text-xs font-semibold">{contact.name}</p>
-                    <p className={contact.active ? 'text-[11px] text-midnight/65' : 'text-[11px] text-white/30'}>{contact.role}</p>
+                    <p className={contact.active ? 'text-[11px] text-white/65' : 'text-[11px] text-white/30'}>{contact.role}</p>
                   </div>
                   <MoreVertical size={14} />
                 </div>

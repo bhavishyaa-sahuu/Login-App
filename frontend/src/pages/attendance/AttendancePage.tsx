@@ -294,7 +294,7 @@ export default function AttendancePage() {
   const getStatusBadge = (status: string) => {
     const styles: Record<string, string> = {
       present: 'bg-emerald-500/15 text-emerald-400 border border-emerald-500/35',
-      late: 'bg-amber-500/15 text-amber-400 border border-amber-500/35',
+      late: 'bg-violet-500/15 text-violet-400 border border-violet-500/35',
       half_day: 'bg-blue-500/15 text-blue-400 border border-blue-500/35',
       absent: 'bg-red-500/15 text-red-400 border border-red-500/35',
       holiday: 'bg-purple-500/15 text-purple-400 border border-purple-500/35',
@@ -409,7 +409,7 @@ export default function AttendancePage() {
                   <div className="text-center space-y-0.5">
                     <p className="text-xs text-white/30">Clocked In: <span className="font-mono text-white/70">{formatTime(todayStatus?.clockIn)}</span></p>
                     {todayStatus?.breakDurationMinutes > 0 && (
-                      <p className="text-xs text-amber-400/80">Break Duration: <span className="font-mono">{todayStatus.breakDurationMinutes} mins</span></p>
+                      <p className="text-xs text-violet-400/80">Break Duration: <span className="font-mono">{todayStatus.breakDurationMinutes} mins</span></p>
                     )}
                     <p className="text-xs text-white/30">Clocked Out: <span className="font-mono text-white/70">{formatTime(todayStatus?.clockOut)}</span></p>
                   </div>
@@ -424,9 +424,9 @@ export default function AttendancePage() {
                     {todayStatus?.activeBreak ? (
                       <div className="flex items-center justify-between w-full">
                         <div className="flex items-center gap-2">
-                          <Coffee size={16} className="text-amber-400 animate-bounce" />
+                          <Coffee size={16} className="text-violet-400 animate-bounce" />
                           <div className="text-left">
-                            <p className="text-xs text-amber-400 font-semibold uppercase">On break ({todayStatus.activeBreak.breakType})</p>
+                            <p className="text-xs text-violet-400 font-semibold uppercase">On break ({todayStatus.activeBreak.breakType})</p>
                             <p className="text-[10px] text-white/30">Started at {new Date(todayStatus.activeBreak.startTime).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}</p>
                           </div>
                         </div>
@@ -505,7 +505,7 @@ export default function AttendancePage() {
                 </div>
                 <div className="glass-card rounded-2xl p-4">
                   <p className="text-xs text-white/35">Late Arrivals</p>
-                  <p className="text-2xl font-bold text-amber-400 mt-1">{monthlyStats?.late || 0}</p>
+                  <p className="text-2xl font-bold text-violet-400 mt-1">{monthlyStats?.late || 0}</p>
                 </div>
                 <div className="glass-card rounded-2xl p-4">
                   <p className="text-xs text-white/35">Half Days</p>
@@ -740,7 +740,7 @@ export default function AttendancePage() {
                             <td className="p-4 text-xs text-white/70 max-w-[150px] truncate">{req.reason}</td>
                             <td className="p-4">
                               <span className={cn('text-[10px] font-bold px-2 py-0.5 rounded-full uppercase border',
-                                req.status === 'pending' ? 'bg-amber-500/10 text-amber-400 border-amber-500/20' :
+                                req.status === 'pending' ? 'bg-violet-500/10 text-violet-400 border-violet-500/20' :
                                 req.status === 'approved' ? 'bg-emerald-500/10 text-emerald-400 border-emerald-500/20' :
                                 'bg-rose-500/10 text-rose-400 border-rose-500/20'
                               )}>

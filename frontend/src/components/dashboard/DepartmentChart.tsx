@@ -1,7 +1,7 @@
 import { Pie, PieChart, ResponsiveContainer, Cell, Tooltip } from 'recharts';
 import { Building2 } from 'lucide-react';
 
-const COLORS = ['#307FE2', '#00205B', '#F2A900', '#003087', '#FFE264', '#60a5fa'];
+const COLORS = ['#60A5FA', '#1E1B4B', '#8B5CF6', '#4F46E5', '#34D399', '#60a5fa'];
 
 interface DepartmentPoint {
   id?: string;
@@ -27,7 +27,7 @@ export default function DepartmentChart({ data = [] }: { data?: DepartmentPoint[
           <h2 className="text-sm font-semibold text-white/88">Department Mix</h2>
           <p className="mt-1 text-xs text-white/34">Headcount by function</p>
         </div>
-        <Building2 size={17} className="text-amber-400" />
+        <Building2 size={17} className="text-violet-400" />
       </div>
 
       <div className="grid grid-cols-[128px_1fr] items-center gap-4">

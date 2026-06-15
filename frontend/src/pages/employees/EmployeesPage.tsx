@@ -116,19 +116,19 @@ export default function EmployeesPage() {
             className="input-field pl-9"
           />
           {isFetching && (
-            <div className="absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 border-2 border-amber-400/30 border-t-amber-400 rounded-full animate-spin" />
+            <div className="absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 border-2 border-violet-400/30 border-t-violet-400 rounded-full animate-spin" />
           )}
         </div>
 
         <div className="flex items-center gap-2 flex-shrink-0">
           <button
             onClick={() => setShowFilters(!showFilters)}
-            className={cn('btn-secondary flex items-center gap-2', showFilters && 'border-amber-400/50 text-amber-300')}
+            className={cn('btn-secondary flex items-center gap-2', showFilters && 'border-violet-400/50 text-violet-300')}
           >
             <Filter size={15} />
             Filters
             {Object.values(filters).some(Boolean) && (
-              <span className="w-2 h-2 rounded-full bg-amber-400" />
+              <span className="w-2 h-2 rounded-full bg-violet-400" />
             )}
           </button>
 
@@ -136,13 +136,13 @@ export default function EmployeesPage() {
           <div className="flex rounded-lg overflow-hidden" style={{ border: '1px solid rgba(255,255,255,0.08)' }}>
             <button
               onClick={() => setViewMode('table')}
-              className={cn('p-2 transition-colors', viewMode === 'table' ? 'bg-amber-400/20 text-amber-300' : 'hover:bg-white/5 text-white/40')}
+              className={cn('p-2 transition-colors', viewMode === 'table' ? 'bg-violet-400/20 text-violet-300' : 'hover:bg-white/5 text-white/40')}
             >
               <LayoutList size={15} />
             </button>
             <button
               onClick={() => setViewMode('card')}
-              className={cn('p-2 transition-colors', viewMode === 'card' ? 'bg-amber-400/20 text-amber-300' : 'hover:bg-white/5 text-white/40')}
+              className={cn('p-2 transition-colors', viewMode === 'card' ? 'bg-violet-400/20 text-violet-300' : 'hover:bg-white/5 text-white/40')}
             >
               <LayoutGrid size={15} />
             </button>
@@ -235,7 +235,7 @@ export default function EmployeesPage() {
         <div className="flex flex-col items-center justify-center py-24 glass-card rounded-2xl">
           <div className="w-16 h-16 rounded-2xl flex items-center justify-center mb-4"
             style={{ background: 'rgba(79,70,229,0.1)' }}>
-            <Users size={28} className="text-amber-300/50" />
+            <Users size={28} className="text-violet-300/50" />
           </div>
           <h3 className="text-lg font-semibold text-white/50 mb-2">No employees found</h3>
           <p className="text-sm text-white/25">
@@ -286,10 +286,10 @@ export default function EmployeesPage() {
                   className={cn(
                     'w-8 h-8 rounded-lg text-sm font-medium transition-all',
                     page === p
-                      ? 'text-[#001133]'
+                      ? 'text-[#0F0A2A]'
                       : 'text-white/30 hover:text-white/60 hover:bg-white/5'
                   )}
-                  style={page === p ? { background: 'linear-gradient(135deg, #FFE264, #F2A900)' } : {}}
+                  style={page === p ? { background: 'linear-gradient(135deg, #34D399, #8B5CF6)' } : {}}
                 >
                   {p}
                 </button>

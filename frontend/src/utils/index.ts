@@ -131,7 +131,7 @@ export function generateAvatarColor(name: string): string {
     'from-lime-400 to-emerald-500',
     'from-emerald-500 to-teal-600',
     'from-rose-500 to-pink-600',
-    'from-amber-500 to-orange-600',
+    'from-violet-500 to-orange-600',
     'from-cyan-500 to-sky-600',
   ];
   let hash = 0;

@@ -18,8 +18,8 @@ export default function ProtectedRoute({ children, roles, permissions }: Protect
       <div className="h-screen flex items-center justify-center" style={{ background: 'var(--bg-app-gradient)' }}>
         <div className="flex flex-col items-center gap-4">
           <div className="w-12 h-12 rounded-2xl flex items-center justify-center"
-            style={{ background: 'linear-gradient(135deg, #FFE264, #F2A900)' }}>
-            <Loader2 size={24} className="text-[#001133] animate-spin" />
+            style={{ background: 'linear-gradient(135deg, #34D399, #8B5CF6)' }}>
+            <Loader2 size={24} className="text-[#0F0A2A] animate-spin" />
           </div>
           <p className="text-sm text-white/40">Loading Vantage...</p>
         </div>

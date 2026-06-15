@@ -25,7 +25,7 @@ export default function VerifyEmailPage() {
       : data?.message || 'Email verified';
 
   return (
-    <div className="min-h-screen bg-[#020617] flex items-center justify-center p-6">
+    <div className="min-h-screen bg-[#0F0A2A] flex items-center justify-center p-6">
       <div className="glass-card rounded-2xl p-8 w-full max-w-md text-center">
         <div className="mx-auto mb-5 h-14 w-14 rounded-2xl flex items-center justify-center bg-white/5">
           {isLoading ? (

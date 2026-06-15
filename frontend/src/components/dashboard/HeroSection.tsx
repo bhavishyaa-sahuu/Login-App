@@ -13,7 +13,7 @@ export default function HeroSection({ name = 'there', activeEmployees = 0, newTh
     <motion.section
       initial={{ opacity: 0, y: 12 }}
       animate={{ opacity: 1, y: 0 }}
-      className="overflow-hidden rounded-lg border border-primary/14 bg-[linear-gradient(135deg,rgba(242,169,0,.15),rgba(255,226,100,.05)_48%,rgba(255,255,255,.03))] p-5"
+      className="overflow-hidden rounded-lg border border-primary/14 bg-[linear-gradient(135deg,rgba(139,92,246,.15),rgba(52,211,153,.05)_48%,rgba(255,255,255,.03))] p-5"
     >
       <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
         <div>

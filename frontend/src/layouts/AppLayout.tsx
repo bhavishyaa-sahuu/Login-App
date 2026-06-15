@@ -123,8 +123,8 @@ export default function AppLayout() {
     <div className="flex h-full flex-col">
       <div className={cn('mb-1 flex items-center px-4 py-5', collapsed ? 'justify-center' : 'gap-3')}>
         {collapsed ? (
-          <div className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-[#FFE264] to-[#F2A900] shadow-[0_0_24px_rgba(242,169,0,0.22)]">
-            <Users size={18} className="text-[#001133]" />
+          <div className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-[#A78BFA] to-[#7C3AED] shadow-[0_0_24px_rgba(139,92,246,0.25)]">
+            <Users size={18} className="text-white" />
           </div>
         ) : (
           <Logo size="sm" />
@@ -135,7 +135,7 @@ export default function AppLayout() {
         <div className="px-4 pb-3">
           <button
             onClick={() => setCmdOpen(true)}
-            className="flex w-full items-center gap-2 rounded-md border border-white/5 bg-black/25 px-3 py-2 text-left text-xs text-white/35 transition hover:border-sun/20 hover:text-white/70"
+            className="flex w-full items-center gap-2 rounded-md border border-white/5 bg-black/25 px-3 py-2 text-left text-xs text-white/35 transition hover:border-violet-500/20 hover:text-white/70"
           >
             <Search size={13} />
             <span className="flex-1 truncate">Search...</span>
@@ -173,8 +173,8 @@ export default function AppLayout() {
 
       <div className="border-t border-white/5 p-3">
         {!collapsed && (
-          <div className="mb-3 rounded-lg border border-sun/10 bg-sun/[0.06] px-3 py-3">
-            <div className="flex items-center gap-2 text-xs font-semibold text-accent">
+          <div className="mb-3 rounded-lg border border-violet-500/10 bg-violet-500/[0.06] px-3 py-3">
+            <div className="flex items-center gap-2 text-xs font-semibold text-emerald-400">
               <CircleDot size={12} className="animate-pulse" />
               HR systems live
             </div>
@@ -189,7 +189,7 @@ export default function AppLayout() {
           )}
           onClick={() => navigate('/settings')}
         >
-          <div className="avatar h-8 w-8 flex-shrink-0 bg-gradient-to-br from-[#FFE264] to-[#F2A900] text-xs">
+          <div className="avatar h-8 w-8 flex-shrink-0 bg-gradient-to-br from-[#A78BFA] to-[#7C3AED] text-xs">
             {user?.profilePictureUrl || user?.profile_picture_url ? (
               <img src={user.profilePictureUrl || user.profile_picture_url} alt="" className="h-full w-full rounded-full object-cover" />
             ) : (
@@ -247,11 +247,11 @@ export default function AppLayout() {
             onClick={() => setCollapsed(!collapsed)}
             className="absolute -right-3 top-7 z-30 flex h-6 w-6 items-center justify-center rounded-full transition-all duration-200 hover:scale-110"
             style={{
-              background: 'linear-gradient(135deg, #FFE264, #F2A900)',
-              boxShadow: '0 0 16px rgba(242, 169, 0, 0.36)',
+              background: 'linear-gradient(135deg, #A78BFA, #7C3AED)',
+              boxShadow: '0 0 16px rgba(139, 92, 246, 0.4)',
             }}
           >
-            {collapsed ? <ChevronRight size={12} className="text-[#001133]" /> : <ChevronLeft size={12} className="text-[#001133]" />}
+            {collapsed ? <ChevronRight size={12} className="text-white" /> : <ChevronLeft size={12} className="text-white" />}
           </button>
         </motion.aside>
 
@@ -318,7 +318,7 @@ export default function AppLayout() {
               </button>
               <button
                 onClick={() => navigate('/settings')}
-                className="avatar h-8 w-8 cursor-pointer text-xs transition-all hover:ring-2 hover:ring-sun/50"
+                className="avatar h-8 w-8 cursor-pointer text-xs transition-all hover:ring-2 hover:ring-violet-500/50"
               >
                 {user?.profilePictureUrl || user?.profile_picture_url ? (
                   <img src={user.profilePictureUrl || user.profile_picture_url} alt="" className="h-full w-full rounded-full object-cover" />

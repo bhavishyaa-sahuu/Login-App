@@ -36,12 +36,12 @@ export default function DepartmentDetailsPage() {
         <div className="flex items-center gap-4">
           <div className="w-16 h-16 rounded-2xl flex items-center justify-center"
             style={{ background: 'linear-gradient(135deg, rgba(79,70,229,0.3), rgba(124,58,237,0.2))' }}>
-            <BarChart3 size={28} className="text-amber-300" />
+            <BarChart3 size={28} className="text-violet-300" />
           </div>
           <div>
             <h1 className="text-2xl font-bold text-white/90">{dept.name}</h1>
             <div className="flex items-center gap-3 mt-1">
-              <span className="font-mono text-xs text-amber-300">{dept.code}</span>
+              <span className="font-mono text-xs text-violet-300">{dept.code}</span>
               {dept.location && (
                 <span className="flex items-center gap-1 text-xs text-white/35">
                   <MapPin size={11} /> {dept.location}
@@ -103,7 +103,7 @@ export default function DepartmentDetailsPage() {
                   {dept.headEmail && (
                     <div className="flex items-center justify-between gap-2 text-white/50">
                       <span className="text-white/35">Email:</span>
-                      <a href={`mailto:${dept.headEmail}`} className="text-amber-300 hover:underline truncate max-w-[150px]">{dept.headEmail}</a>
+                      <a href={`mailto:${dept.headEmail}`} className="text-violet-300 hover:underline truncate max-w-[150px]">{dept.headEmail}</a>
                     </div>
                   )}
                   {dept.headPhone && (
@@ -130,7 +130,7 @@ export default function DepartmentDetailsPage() {
                 {dept.contactEmail && (
                   <div className="flex items-center justify-between gap-2 text-white/50">
                     <span className="text-white/35">Email:</span>
-                    <a href={`mailto:${dept.contactEmail}`} className="text-amber-300 hover:underline truncate max-w-[150px]">{dept.contactEmail}</a>
+                    <a href={`mailto:${dept.contactEmail}`} className="text-violet-300 hover:underline truncate max-w-[150px]">{dept.contactEmail}</a>
                   </div>
                 )}
               </div>
@@ -161,7 +161,7 @@ export default function DepartmentDetailsPage() {
           {dept.hireTrend && dept.hireTrend.length > 0 && (
             <div className="glass-card rounded-2xl p-4">
               <div className="flex items-center gap-2 mb-3">
-                <TrendingUp size={13} className="text-amber-400" />
+                <TrendingUp size={13} className="text-violet-400" />
                 <p className="text-xs text-white/35">Hiring Trend (12 months)</p>
               </div>
               <div className="h-[100px] w-full relative">
@@ -170,7 +170,7 @@ export default function DepartmentDetailsPage() {
                     <XAxis dataKey="month" tick={{ fill: 'rgba(255,255,255,0.2)', fontSize: 9 }} axisLine={false} tickLine={false} />
                     <YAxis tick={{ fill: 'rgba(255,255,255,0.2)', fontSize: 9 }} axisLine={false} tickLine={false} />
                     <Tooltip contentStyle={{ background: 'var(--glass-card-bg)', border: '1px solid var(--border-layout-inner)', borderRadius: 8, fontSize: 11, color: 'var(--text-color-base)' }} itemStyle={{ color: 'var(--text-color-base)' }} labelStyle={{ color: 'var(--text-color-base)' }} />
-                    <Bar dataKey="count" fill="#307FE2" radius={[3, 3, 0, 0]} />
+                    <Bar dataKey="count" fill="#60A5FA" radius={[3, 3, 0, 0]} />
                   </BarChart>
                 </ResponsiveContainer>
               </div>

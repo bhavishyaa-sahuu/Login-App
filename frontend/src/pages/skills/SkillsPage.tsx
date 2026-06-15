@@ -13,10 +13,10 @@ import SkillFormModal from '../../components/skills/SkillFormModal'
 import { debounce, cn } from '../../utils'
 
 const CATEGORY_COLORS: Record<string, string> = {
-  Technical: '#307FE2',
-  'Soft Skills': '#FFE264',
-  Management: '#00205B',
-  'Domain Knowledge': '#F2A900',
+  Technical: '#60A5FA',
+  'Soft Skills': '#34D399',
+  Management: '#1E1B4B',
+  'Domain Knowledge': '#8B5CF6',
 }
 
 export default function SkillsPage() {
@@ -65,13 +65,13 @@ export default function SkillsPage() {
         <SearchInput value={search} onChange={v => { setSearch(v); doSearch(v) }} placeholder="Search skills..." isLoading={isLoading} className="max-w-xs" />
         <div className="flex gap-2 flex-wrap">
           <button onClick={() => setCategoryFilter('')}
-            className={cn('px-3 py-1.5 rounded-lg text-xs font-medium transition-all', !categoryFilter ? 'text-[#001133]' : 'btn-secondary')}
-            style={!categoryFilter ? { background: 'linear-gradient(135deg, #FFE264, #F2A900)' } : {}}>
+            className={cn('px-3 py-1.5 rounded-lg text-xs font-medium transition-all', !categoryFilter ? 'text-[#0F0A2A]' : 'btn-secondary')}
+            style={!categoryFilter ? { background: 'linear-gradient(135deg, #34D399, #8B5CF6)' } : {}}>
             All
           </button>
           {(categories || []).map((cat: any) => (
             <button key={cat.id} onClick={() => setCategoryFilter(categoryFilter === cat.id ? '' : cat.id)}
-              className={cn('px-3 py-1.5 rounded-lg text-xs font-medium transition-all border', categoryFilter === cat.id ? (cat.name === 'Soft Skills' || cat.name === 'Domain Knowledge' ? 'text-[#001133] border-transparent' : 'text-white border-transparent') : 'text-white/40 hover:text-white/60 border-white/8')}
+              className={cn('px-3 py-1.5 rounded-lg text-xs font-medium transition-all border', categoryFilter === cat.id ? (cat.name === 'Soft Skills' || cat.name === 'Domain Knowledge' ? 'text-[#0F0A2A] border-transparent' : 'text-white border-transparent') : 'text-white/40 hover:text-white/60 border-white/8')}
               style={categoryFilter === cat.id ? { background: CATEGORY_COLORS[cat.name] || cat.color } : {}}>
               {cat.name}
             </button>
@@ -88,7 +88,7 @@ export default function SkillsPage() {
       ) : (
         <div className="space-y-8">
           {Object.entries(grouped).map(([category, catSkills]) => {
-            const color = CATEGORY_COLORS[category] || '#307FE2'
+            const color = CATEGORY_COLORS[category] || '#60A5FA'
             return (
               <div key={category}>
                 <div className="flex items-center gap-2 mb-4">
@@ -107,7 +107,7 @@ export default function SkillsPage() {
                         {hasRole(['admin', 'hr']) && (
                           <div className="flex gap-0.5 opacity-0 group-hover:opacity-100 transition-opacity">
                             <button onClick={() => setEditSkill(skill)} className="p-1 rounded hover:bg-white/5">
-                              <Edit size={12} className="text-amber-300" />
+                              <Edit size={12} className="text-violet-300" />
                             </button>
                             <button onClick={() => setDeleteTarget(skill)} className="p-1 rounded hover:bg-red-500/10">
                               <Trash2 size={12} className="text-red-400" />

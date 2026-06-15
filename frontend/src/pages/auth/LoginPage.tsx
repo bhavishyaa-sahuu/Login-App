@@ -45,15 +45,15 @@ export default function LoginPage() {
 
 
   return (
-    <div className="min-h-screen bg-[radial-gradient(circle_at_10%_10%,rgba(255,226,100,0.18),transparent_40rem),radial-gradient(circle_at_90%_90%,rgba(48,127,226,0.28),transparent_40rem),linear-gradient(135deg,#FFE264_-10%,#F2A900_15%,#307FE2_55%,#00205B_100%)] flex relative overflow-hidden">
+    <div className="min-h-screen bg-[radial-gradient(circle_at_10%_10%,rgba(139,92,246,0.2),transparent_40rem),radial-gradient(circle_at_90%_90%,rgba(52,211,153,0.15),transparent_40rem),linear-gradient(135deg,#1E1B4B_0%,#4F46E5_35%,#8B5CF6_65%,#0F0A2A_100%)] flex relative overflow-hidden">
       {/* Ambient background blobs */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <div className="absolute -top-40 -left-40 w-96 h-96 rounded-full opacity-20 blur-3xl animate-float"
-          style={{ background: 'radial-gradient(circle, #FFE264 0%, transparent 70%)' }} />
+          style={{ background: 'radial-gradient(circle, #A78BFA 0%, transparent 70%)' }} />
         <div className="absolute top-1/2 -right-20 w-80 h-80 rounded-full opacity-15 blur-3xl animate-float"
-          style={{ background: 'radial-gradient(circle, #307FE2 0%, transparent 70%)', animationDelay: '2s' }} />
+          style={{ background: 'radial-gradient(circle, #34D399 0%, transparent 70%)', animationDelay: '2s' }} />
         <div className="absolute -bottom-20 left-1/3 w-72 h-72 rounded-full opacity-10 blur-3xl animate-float"
-          style={{ background: 'radial-gradient(circle, #003087 0%, transparent 70%)', animationDelay: '4s' }} />
+          style={{ background: 'radial-gradient(circle, #4F46E5 0%, transparent 70%)', animationDelay: '4s' }} />
       </div>
 
       {/* Left panel - Branding */}
@@ -141,7 +141,7 @@ export default function LoginPage() {
               <div>
                 <div className="flex items-center justify-between mb-1.5">
                   <label className="block text-sm font-medium text-white/60">Password</label>
-                  <Link to="/forgot-password" className="text-xs text-accent hover:text-[#F2A900] transition-colors">
+                  <Link to="/forgot-password" className="text-xs text-accent hover:text-[#34D399] transition-colors">
                     Forgot password?
                   </Link>
                 </div>
@@ -172,7 +172,7 @@ export default function LoginPage() {
                   {...register('rememberMe')}
                   type="checkbox"
                   id="rememberMe"
-                  className="w-4 h-4 rounded border-white/10 bg-white/5 text-amber-500 accent-amber-500"
+                  className="w-4 h-4 rounded border-white/10 bg-white/5 text-violet-500 accent-violet-500"
                 />
                 <label htmlFor="rememberMe" className="text-sm text-white/40 cursor-pointer">
                   Remember me for 30 days
@@ -200,7 +200,7 @@ export default function LoginPage() {
 
             <p className="mt-6 text-center text-sm text-white/30">
               Don't have an account?{' '}
-              <Link to="/register" className="text-accent hover:text-[#F2A900] font-medium transition-colors">
+              <Link to="/register" className="text-accent hover:text-[#34D399] font-medium transition-colors">
                 Request access
               </Link>
             </p>

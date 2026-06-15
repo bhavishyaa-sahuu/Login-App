@@ -21,22 +21,22 @@ export default {
         background: 'hsl(var(--background))',
         foreground: 'hsl(var(--foreground))',
         primary: {
-          DEFAULT: '#F2A900',
+          DEFAULT: '#8B5CF6',
           foreground: '#ffffff',
         },
         secondary: {
-          DEFAULT: '#307FE2',
+          DEFAULT: '#60A5FA',
           foreground: '#ffffff',
         },
         accent: {
-          DEFAULT: '#FFE264',
-          foreground: '#00205B',
+          DEFAULT: '#34D399',
+          foreground: '#0F0A2A',
         },
-        sun: '#F2A900',
-        ocean: '#003087',
-        sand: '#FFE264',
-        sky: '#307FE2',
-        midnight: '#00205B',
+        sun: '#8B5CF6',
+        ocean: '#4F46E5',
+        sand: '#34D399',
+        sky: '#60A5FA',
+        midnight: '#1E1B4B',
         destructive: {
           DEFAULT: 'hsl(var(--destructive))',
           foreground: 'hsl(var(--destructive-foreground))',
@@ -67,7 +67,7 @@ export default {
       backgroundImage: {
         'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
         'gradient-conic': 'conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))',
-        'aurora': 'linear-gradient(135deg, #00205B 0%, #307FE2 50%, #F2A900 100%)',
+        'aurora': 'linear-gradient(135deg, #1E1B4B 0%, #4F46E5 50%, #8B5CF6 100%)',
         'glass': 'linear-gradient(135deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.02) 100%)',
       },
       animation: {
@@ -113,9 +113,9 @@ export default {
       },
       boxShadow: {
         'glass': '0 8px 32px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255,255,255,0.1)',
-        'glow': '0 0 20px rgba(242, 169, 0, 0.3)',
-        'glow-blue': '0 0 30px rgba(48, 127, 226, 0.4)',
-        'glow-purple': '0 0 30px rgba(0, 48, 135, 0.4)',
+        'glow': '0 0 20px rgba(139, 92, 246, 0.35)',
+        'glow-blue': '0 0 30px rgba(96, 165, 250, 0.4)',
+        'glow-purple': '0 0 30px rgba(79, 70, 229, 0.4)',
         'card': '0 4px 24px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.07)',
       },
     },

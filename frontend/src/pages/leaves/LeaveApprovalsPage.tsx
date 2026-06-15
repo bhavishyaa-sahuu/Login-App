@@ -50,7 +50,7 @@ export default function LeaveApprovalsPage() {
             { label: 'Pending', value: stats.pending, color: '#D97706', icon: Clock },
             { label: 'Approved', value: stats.approved, color: '#059669', icon: CheckCircle2 },
             { label: 'Rejected', value: stats.rejected, color: '#DC2626', icon: XCircle },
-            { label: 'Total', value: stats.total, color: '#307FE2', icon: Users },
+            { label: 'Total', value: stats.total, color: '#60A5FA', icon: Users },
           ].map(({ label, value, color, icon: Icon }) => (
             <div key={label} className="glass-card rounded-xl p-4">
               <div className="flex items-center justify-between">
@@ -87,7 +87,7 @@ export default function LeaveApprovalsPage() {
                 <p className="text-xs text-white/25">→ {formatDate(leave.endDate)}</p>
               </div>
               <div className="flex gap-2">
-                <div className="px-3 py-1 rounded-lg text-xs text-amber-400 font-medium"
+                <div className="px-3 py-1 rounded-lg text-xs text-violet-400 font-medium"
                   style={{ background: 'rgba(245,158,11,0.12)' }}>
                   <Clock size={11} className="inline mr-1" />Pending
                 </div>

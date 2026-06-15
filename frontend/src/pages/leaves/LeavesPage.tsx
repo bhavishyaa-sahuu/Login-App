@@ -59,7 +59,7 @@ export default function LeavesPage() {
     const icons: Record<string, any> = {
       approved: <CheckCircle2 size={14} className="text-emerald-400" />,
       rejected: <XCircle size={14} className="text-red-400" />,
-      pending: <Clock size={14} className="text-amber-400" />,
+      pending: <Clock size={14} className="text-violet-400" />,
       cancelled: <Ban size={14} className="text-white/30" />,
       manager_approved: <CheckCircle2 size={14} className="text-blue-400" />,
     }
@@ -166,7 +166,7 @@ export default function LeavesPage() {
                     'text-xs font-semibold capitalize px-2.5 py-1 rounded-full',
                     leave.status === 'approved' && 'bg-emerald-500/15 text-emerald-400',
                     leave.status === 'rejected' && 'bg-red-500/15 text-red-400',
-                    leave.status === 'pending' && 'bg-amber-500/15 text-amber-400',
+                    leave.status === 'pending' && 'bg-violet-500/15 text-violet-400',
                     leave.status === 'cancelled' && 'bg-white/8 text-white/30',
                     leave.status === 'manager_approved' && 'bg-emerald-400/15 text-blue-400',
                   )}>

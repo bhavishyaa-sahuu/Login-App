@@ -10,8 +10,8 @@ export default function NotFoundPage() {
       <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="text-center">
         <div className="flex items-center justify-center gap-3 mb-8">
           <div className="w-10 h-10 rounded-xl flex items-center justify-center"
-            style={{ background: 'linear-gradient(135deg, #FFE264, #F2A900)' }}>
-            <Users size={20} className="text-[#001133]" />
+            style={{ background: 'linear-gradient(135deg, #34D399, #8B5CF6)' }}>
+            <Users size={20} className="text-[#0F0A2A]" />
           </div>
           <span className="text-xl font-bold gradient-text">Vantage</span>
         </div>

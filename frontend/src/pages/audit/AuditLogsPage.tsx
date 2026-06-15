@@ -11,11 +11,11 @@ import Avatar from '../../components/Avatar/Avatar';
 import { formatRelativeDate, cn, debounce } from '../../utils';
 
 const ENTITY_COLORS: Record<string, string> = {
-  employee: '#307FE2',
-  department: '#003087',
-  skill: '#F2A900',
-  leave: '#FFE264',
-  auth: '#F2A900',
+  employee: '#60A5FA',
+  department: '#4F46E5',
+  skill: '#8B5CF6',
+  leave: '#34D399',
+  auth: '#8B5CF6',
   document: '#94a3b8',
 };
 
@@ -34,7 +34,7 @@ function ChangesDiff({ oldValues, newValues }: { oldValues: any; newValues: any 
   if (allKeys.length === 0) return <p className="text-xs text-white/30 italic">No field differences recorded</p>;
 
   return (
-    <div className="mt-3 overflow-x-auto rounded-xl border border-white/5 bg-[#001133]/40 p-3">
+    <div className="mt-3 overflow-x-auto rounded-xl border border-white/5 bg-[#0F0A2A]/40 p-3">
       <p className="text-xs font-semibold text-white/50 mb-2">Detailed Changes</p>
       <table className="w-full text-xs text-left border-collapse">
         <thead>
@@ -130,9 +130,9 @@ export default function AuditLogsPage() {
               style={
                 entityType === type
                   ? {
-                      background: `${ENTITY_COLORS[type] || '#F2A900'}20`,
-                      borderColor: `${ENTITY_COLORS[type] || '#F2A900'}40`,
-                      color: ENTITY_COLORS[type] || '#F2A900',
+                      background: `${ENTITY_COLORS[type] || '#8B5CF6'}20`,
+                      borderColor: `${ENTITY_COLORS[type] || '#8B5CF6'}40`,
+                      color: ENTITY_COLORS[type] || '#8B5CF6',
                     }
                   : {}
               }
@@ -191,9 +191,9 @@ export default function AuditLogsPage() {
                         <span
                           className="text-[10px] px-2.5 py-0.5 rounded-full capitalize font-semibold border"
                           style={{
-                            background: `${ENTITY_COLORS[log.entity_type] || '#F2A900'}12`,
-                            borderColor: `${ENTITY_COLORS[log.entity_type] || '#F2A900'}32`,
-                            color: ENTITY_COLORS[log.entity_type] || '#F2A900',
+                            background: `${ENTITY_COLORS[log.entity_type] || '#8B5CF6'}12`,
+                            borderColor: `${ENTITY_COLORS[log.entity_type] || '#8B5CF6'}32`,
+                            color: ENTITY_COLORS[log.entity_type] || '#8B5CF6',
                           }}
                         >
                           {log.entity_type}

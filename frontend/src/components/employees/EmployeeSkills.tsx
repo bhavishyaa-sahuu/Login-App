@@ -16,7 +16,7 @@ interface EmployeeSkillsProps {
   onRefresh: () => void
 }
 
-const PROFICIENCY_COLORS = ['', '#94A3B8', '#38BDF8', '#307FE2', '#FFE264', '#F2A900']
+const PROFICIENCY_COLORS = ['', '#94A3B8', '#38BDF8', '#60A5FA', '#34D399', '#8B5CF6']
 
 export default function EmployeeSkills({
   skills,
@@ -132,7 +132,7 @@ export default function EmployeeSkills({
                   >
                     <div className="space-y-1">
                       <div className="flex items-center gap-2">
-                        {skill.isPrimary && <Star size={12} className="text-amber-400 fill-amber-400" />}
+                        {skill.isPrimary && <Star size={12} className="text-violet-400 fill-violet-400" />}
                         <span className="text-sm font-medium text-white/80">{skill.skillName}</span>
                         {getStatusBadge(skill.status, skill.rejectionReason)}
                       </div>

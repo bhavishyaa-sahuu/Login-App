@@ -17,7 +17,7 @@ interface StatCardProps {
 }
 
 export default function StatCard({
-  title, value, icon: Icon, color = '#307FE2',
+  title, value, icon: Icon, color = '#60A5FA',
   subtitle, trend, trendValue, trendLabel, index = 0, className,
 }: StatCardProps) {
   return (

@@ -17,10 +17,10 @@ export default function UnauthorizedPage() {
           <div
             className="w-10 h-10 rounded-xl flex items-center justify-center"
             style={{
-              background: 'linear-gradient(135deg, #FFE264, #F2A900)',
+              background: 'linear-gradient(135deg, #34D399, #8B5CF6)',
             }}
           >
-            <ShieldAlert size={20} className="text-[#001133]" />
+            <ShieldAlert size={20} className="text-[#0F0A2A]" />
           </div>
 
           <span className="text-xl font-bold gradient-text">

@@ -41,13 +41,13 @@ export default function RegisterPage() {
   }
 
   return (
-    <div className="min-h-screen bg-[radial-gradient(circle_at_10%_10%,rgba(255,226,100,0.18),transparent_40rem),radial-gradient(circle_at_90%_90%,rgba(48,127,226,0.28),transparent_40rem),linear-gradient(135deg,#FFE264_-10%,#F2A900_15%,#307FE2_55%,#00205B_100%)] flex items-center justify-center p-6 relative overflow-hidden">
+    <div className="min-h-screen bg-[radial-gradient(circle_at_10%_10%,rgba(139,92,246,0.2),transparent_40rem),radial-gradient(circle_at_90%_90%,rgba(52,211,153,0.15),transparent_40rem),linear-gradient(135deg,#1E1B4B_0%,#4F46E5_35%,#8B5CF6_65%,#0F0A2A_100%)] flex items-center justify-center p-6 relative overflow-hidden">
       {/* Ambient background blobs */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <div className="absolute -top-40 -right-40 w-96 h-96 rounded-full opacity-15 blur-3xl animate-float"
-          style={{ background: 'radial-gradient(circle, #FFE264 0%, transparent 70%)' }} />
+          style={{ background: 'radial-gradient(circle, #A78BFA 0%, transparent 70%)' }} />
         <div className="absolute -bottom-40 -left-40 w-96 h-96 rounded-full opacity-15 blur-3xl animate-float"
-          style={{ background: 'radial-gradient(circle, #307FE2 0%, transparent 70%)', animationDelay: '2s' }} />
+          style={{ background: 'radial-gradient(circle, #34D399 0%, transparent 70%)', animationDelay: '2s' }} />
       </div>
 
       <motion.div initial={{ opacity: 0, scale: 0.97 }} animate={{ opacity: 1, scale: 1 }} className="w-full max-w-md relative z-10">
@@ -100,7 +100,7 @@ export default function RegisterPage() {
 
           <p className="mt-6 text-center text-sm text-white/30">
             Already have an account?{' '}
-            <Link to="/login" className="text-accent hover:text-[#F2A900] font-medium transition-colors">Sign in</Link>
+            <Link to="/login" className="text-accent hover:text-[#34D399] font-medium transition-colors">Sign in</Link>
           </p>
         </div>
       </motion.div>

@@ -52,7 +52,7 @@ export default function EmployeeProfileHeader({ employee, canEdit, onEdit, onRef
   return (
     <motion.div initial={{ opacity: 0, y: -10 }} animate={{ opacity: 1, y: 0 }} className="glass-card rounded-2xl overflow-hidden">
       {/* Banner */}
-      <div className="h-28 relative" style={{ background: 'radial-gradient(circle at 80% 20%, rgba(242, 169, 0, 0.2), transparent), linear-gradient(135deg, #00205B 0%, #003087 50%, #307FE2 100%)' }}>
+      <div className="h-28 relative" style={{ background: 'radial-gradient(circle at 80% 20%, rgba(139, 92, 246, 0.2), transparent), linear-gradient(135deg, #1E1B4B 0%, #4F46E5 50%, #60A5FA 100%)' }}>
         <div className="absolute inset-0 opacity-20"
           style={{ backgroundImage: 'radial-gradient(circle at 20% 50%, white 1px, transparent 1px), radial-gradient(circle at 80% 80%, white 1px, transparent 1px)', backgroundSize: '30px 30px' }} />
       </div>

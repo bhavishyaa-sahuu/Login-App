@@ -22,12 +22,12 @@ import {
   RefreshCw
 } from 'lucide-react'
 
-const COLORS = ['#307FE2', '#F2A900', '#003087', '#FFE264', '#00205B', '#ef4444', '#94a3b8', '#64748b']
+const COLORS = ['#60A5FA', '#8B5CF6', '#4F46E5', '#34D399', '#1E1B4B', '#ef4444', '#94a3b8', '#64748b']
 
 const TooltipStyle = {
   contentStyle: {
     background: 'rgba(0, 17, 51, 0.95)',
-    border: '1px solid rgba(242, 169, 0, 0.2)',
+    border: '1px solid rgba(139, 92, 246, 0.2)',
     borderRadius: 12,
     fontSize: 12,
     color: '#f8fafc',
@@ -217,7 +217,7 @@ export default function AnalyticsPage() {
                       }}
                       className={`flex flex-col items-center justify-center p-4 rounded-xl border text-center transition ${
                         reportType === type.id
-                          ? 'border-accent bg-accent/5 text-accent shadow-[0_0_15px_rgba(242,169,0,0.15)]'
+                          ? 'border-accent bg-accent/5 text-accent shadow-[0_0_15px_rgba(139,92,246,0.15)]'
                           : 'border-white/5 bg-black/20 text-white/60 hover:border-white/10 hover:text-white/80'
                       }`}
                     >
@@ -246,7 +246,7 @@ export default function AnalyticsPage() {
                       onClick={() => setFormat(fmt.id as any)}
                       className={`flex items-center gap-3 p-3.5 rounded-xl border transition ${
                         format === fmt.id
-                          ? 'border-accent bg-accent/5 text-accent shadow-[0_0_15px_rgba(242,169,0,0.15)]'
+                          ? 'border-accent bg-accent/5 text-accent shadow-[0_0_15px_rgba(139,92,246,0.15)]'
                           : 'border-white/5 bg-black/20 text-white/60 hover:border-white/10 hover:text-white/80'
                       }`}
                     >
@@ -362,7 +362,7 @@ export default function AnalyticsPage() {
               <button
                 onClick={handleDownload}
                 disabled={exporting}
-                className="flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-accent to-[#FFE264] text-[#001133] font-semibold text-sm hover:opacity-95 transition-all disabled:opacity-50"
+                className="flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-accent to-[#34D399] text-[#0F0A2A] font-semibold text-sm hover:opacity-95 transition-all disabled:opacity-50"
               >
                 {exporting ? (
                   <>
@@ -420,15 +420,15 @@ export default function AnalyticsPage() {
                   <AreaChart data={growth} margin={{ top: 5, right: 5, bottom: 0, left: -20 }}>
                     <defs>
                       <linearGradient id="growthGrad" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0%" stopColor="#307FE2" stopOpacity={0.4} />
-                        <stop offset="100%" stopColor="#307FE2" stopOpacity={0} />
+                        <stop offset="0%" stopColor="#60A5FA" stopOpacity={0.4} />
+                        <stop offset="100%" stopColor="#60A5FA" stopOpacity={0} />
                       </linearGradient>
                     </defs>
                     <CartesianGrid strokeDasharray="3 3" stroke="rgba(255,255,255,0.02)" />
                     <XAxis dataKey="month" tick={{ fill: 'rgba(255,255,255,0.3)', fontSize: 11 }} axisLine={false} tickLine={false} />
                     <YAxis tick={{ fill: 'rgba(255,255,255,0.3)', fontSize: 11 }} axisLine={false} tickLine={false} />
                     <Tooltip {...TooltipStyle} cursor={false} />
-                    <Area type="monotone" dataKey="count" name="New Hires" stroke="#307FE2" strokeWidth={2.5} fill="url(#growthGrad)" />
+                    <Area type="monotone" dataKey="count" name="New Hires" stroke="#60A5FA" strokeWidth={2.5} fill="url(#growthGrad)" />
                   </AreaChart>
                 </ResponsiveContainer>
               </div>
@@ -440,8 +440,8 @@ export default function AnalyticsPage() {
                   <BarChart data={monthlyHiring} margin={{ top: 5, right: 5, bottom: 0, left: -20 }}>
                     <defs>
                       <linearGradient id="hiringGrad" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0%" stopColor="#FFE264" stopOpacity={0.9} />
-                        <stop offset="100%" stopColor="#F2A900" stopOpacity={0.3} />
+                        <stop offset="0%" stopColor="#34D399" stopOpacity={0.9} />
+                        <stop offset="100%" stopColor="#8B5CF6" stopOpacity={0.3} />
                       </linearGradient>
                     </defs>
                     <CartesianGrid strokeDasharray="3 3" stroke="rgba(255,255,255,0.02)" />
@@ -558,12 +558,12 @@ export default function AnalyticsPage() {
                   <BarChart data={leaveTrend} margin={{ top: 5, right: 5, bottom: 0, left: -20 }} barGap={3}>
                     <defs>
                       <linearGradient id="approvedGrad2" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0%" stopColor="#307FE2" stopOpacity={0.9} />
-                        <stop offset="100%" stopColor="#003087" stopOpacity={0.3} />
+                        <stop offset="0%" stopColor="#60A5FA" stopOpacity={0.9} />
+                        <stop offset="100%" stopColor="#4F46E5" stopOpacity={0.3} />
                       </linearGradient>
                       <linearGradient id="pendingGrad2" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0%" stopColor="#FFE264" stopOpacity={0.9} />
-                        <stop offset="100%" stopColor="#F2A900" stopOpacity={0.3} />
+                        <stop offset="0%" stopColor="#34D399" stopOpacity={0.9} />
+                        <stop offset="100%" stopColor="#8B5CF6" stopOpacity={0.3} />
                       </linearGradient>
                       <linearGradient id="rejectedGrad2" x1="0" y1="0" x2="0" y2="1">
                         <stop offset="0%" stopColor="#ef4444" stopOpacity={0.9} />
@@ -589,8 +589,8 @@ export default function AnalyticsPage() {
                   <BarChart data={topSkills.slice(0, 8)} layout="vertical" margin={{ top: 0, right: 20, bottom: 0, left: 80 }}>
                     <defs>
                       <linearGradient id="skillsGrad" x1="0" y1="0" x2="1" y2="0">
-                        <stop offset="0%" stopColor="#003087" stopOpacity={0.4} />
-                        <stop offset="100%" stopColor="#307FE2" stopOpacity={0.95} />
+                        <stop offset="0%" stopColor="#4F46E5" stopOpacity={0.4} />
+                        <stop offset="100%" stopColor="#60A5FA" stopOpacity={0.95} />
                       </linearGradient>
                     </defs>
                     <XAxis type="number" tick={{ fill: 'rgba(255,255,255,0.3)', fontSize: 11 }} axisLine={false} tickLine={false} />
@@ -611,12 +611,12 @@ export default function AnalyticsPage() {
                   <BarChart data={skillByCategory} margin={{ top: 5, right: 5, bottom: 0, left: -10 }} barGap={3}>
                     <defs>
                       <linearGradient id="skillsCatGrad1" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0%" stopColor="#FFE264" stopOpacity={0.9} />
-                        <stop offset="100%" stopColor="#F2A900" stopOpacity={0.3} />
+                        <stop offset="0%" stopColor="#34D399" stopOpacity={0.9} />
+                        <stop offset="100%" stopColor="#8B5CF6" stopOpacity={0.3} />
                       </linearGradient>
                       <linearGradient id="skillsCatGrad2" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0%" stopColor="#307FE2" stopOpacity={0.9} />
-                        <stop offset="100%" stopColor="#003087" stopOpacity={0.3} />
+                        <stop offset="0%" stopColor="#60A5FA" stopOpacity={0.9} />
+                        <stop offset="100%" stopColor="#4F46E5" stopOpacity={0.3} />
                       </linearGradient>
                     </defs>
                     <CartesianGrid strokeDasharray="3 3" stroke="rgba(255,255,255,0.02)" />

@@ -217,7 +217,7 @@ export default function DocumentsPage() {
       <div className="grid grid-cols-1 gap-3 md:grid-cols-3">
         <Metric icon={FileText} label="Total Files" value={documents.length} detail="In selected repository" />
         <Metric icon={ShieldCheck} label="Verified Documents" value={verifiedCount} detail="Ready for audits" tone="sky" />
-        <Metric icon={AlertTriangle} label="Expiring Soon" value={expiringCount} detail="Due within 30 days" tone="amber" />
+        <Metric icon={AlertTriangle} label="Expiring Soon" value={expiringCount} detail="Due within 30 days" tone="violet" />
       </div>
 
       {/* Resource Center Layout */}
@@ -318,7 +318,7 @@ export default function DocumentsPage() {
                           'text-[10px] font-bold uppercase px-2 py-0.5 rounded-full border',
                           doc.isVerified 
                             ? 'bg-emerald-500/15 text-emerald-400 border-emerald-500/20' 
-                            : 'bg-amber-500/15 text-amber-400 border-amber-500/20'
+                            : 'bg-violet-500/15 text-violet-400 border-violet-500/20'
                         )}>
                           {doc.isVerified ? 'Verified' : 'Pending Verification'}
                         </span>
@@ -572,9 +572,9 @@ export default function DocumentsPage() {
 
 function Metric({ icon: Icon, label, value, detail, tone = 'gold' }: any) {
   const toneClass = 
-    tone === 'amber' ? 'text-amber-400 bg-amber-500/10 border-amber-500/20' : 
+    tone === 'violet' ? 'text-violet-400 bg-violet-500/10 border-violet-500/20' : 
     tone === 'sky' ? 'text-sky-400 bg-sky-500/10 border-sky-500/20' : 
-    'text-sun bg-amber-500/10 border-amber-500/20';
+    'text-sun bg-violet-500/10 border-violet-500/20';
   
   return (
     <div className="glass-card rounded-2xl p-5 border border-white/5">

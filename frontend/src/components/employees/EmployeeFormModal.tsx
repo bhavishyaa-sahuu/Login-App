@@ -276,7 +276,7 @@ function EmployeeFormModalInner({ employee, onClose, onSuccess }: EmployeeFormMo
                       isActive && 'text-midnight font-bold',
                       !isCompleted && !isActive && 'text-white/25',
                     )}
-                      style={isActive ? { background: 'linear-gradient(135deg, #FFE264, #F2A900)' } : isCompleted ? {} : { background: 'rgba(255,255,255,0.06)' }}>
+                      style={isActive ? { background: 'linear-gradient(135deg, #34D399, #8B5CF6)' } : isCompleted ? {} : { background: 'rgba(255,255,255,0.06)' }}>
                       {isCompleted ? <Check size={13} /> : idx + 1}
                     </div>
                     <span className={cn('text-xs font-medium hidden sm:block', isActive ? 'text-white/70' : 'text-white/25')}>

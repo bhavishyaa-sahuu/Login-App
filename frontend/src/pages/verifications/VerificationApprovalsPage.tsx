@@ -37,8 +37,8 @@ export default function VerificationApprovalsPage() {
   const getTypeIcon = (type: string) => {
     switch (type) {
       case 'skill': return <Zap size={15} className="text-cyan-400" />
-      case 'certification': return <Award size={15} className="text-amber-400" />
-      case 'education': return <BookOpen size={15} className="text-amber-400" />
+      case 'certification': return <Award size={15} className="text-violet-400" />
+      case 'education': return <BookOpen size={15} className="text-violet-400" />
       default: return <FileText size={15} className="text-indigo-400" />
     }
   }
@@ -100,10 +100,10 @@ export default function VerificationApprovalsPage() {
                 <div>
                   <div className="flex items-center gap-2">
                     <span className="font-semibold text-white/80">{req.employee_name}</span>
-                    <span className="text-xs font-mono text-amber-400">{req.employee_code}</span>
+                    <span className="text-xs font-mono text-violet-400">{req.employee_code}</span>
                   </div>
                   <div className="flex flex-wrap items-center gap-2 mt-1.5">
-                    <span className="text-xs font-semibold capitalize text-amber-300 px-2 py-0.5 rounded bg-amber-400/10 border border-amber-400/20">
+                    <span className="text-xs font-semibold capitalize text-violet-300 px-2 py-0.5 rounded bg-violet-400/10 border border-violet-400/20">
                       {req.type}
                     </span>
                     <span className="text-xs text-white/80 font-medium">{req.credential_name}</span>

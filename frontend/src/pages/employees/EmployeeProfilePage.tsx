@@ -47,9 +47,9 @@ export default function EmployeeProfilePage() {
             onClick={() => setActiveTab(i)}
             className={cn(
               'px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200',
-              activeTab === i ? 'text-[#001133]' : 'text-white/35 hover:text-white/60',
+              activeTab === i ? 'text-[#0F0A2A]' : 'text-white/35 hover:text-white/60',
             )}
-            style={activeTab === i ? { background: 'linear-gradient(135deg, #FFE264, #F2A900)' } : {}}
+            style={activeTab === i ? { background: 'linear-gradient(135deg, #34D399, #8B5CF6)' } : {}}
           >
             {tab}
           </button>
@@ -68,7 +68,7 @@ export default function EmployeeProfilePage() {
               <InfoRow label="Phone" value={employee.phone} />
               <InfoRow label="Personal Email" value={employee.personalEmail} />
               {employee.linkedinUrl && (
-                <InfoRow label="LinkedIn" value={<a href={employee.linkedinUrl} target="_blank" rel="noopener noreferrer" className="text-amber-300 hover:underline truncate max-w-[180px] inline-block">{employee.linkedinUrl}</a>} />
+                <InfoRow label="LinkedIn" value={<a href={employee.linkedinUrl} target="_blank" rel="noopener noreferrer" className="text-violet-300 hover:underline truncate max-w-[180px] inline-block">{employee.linkedinUrl}</a>} />
               )}
               {employee.address?.street && (
                 <InfoRow label="Address" value={`${employee.address.street}, ${employee.address.city}, ${employee.address.state}`} />
@@ -86,7 +86,7 @@ export default function EmployeeProfilePage() {
 
             {/* Professional Info */}
             <InfoCard title="Professional Details">
-              <InfoRow label="Employee Code" value={<span className="font-mono text-amber-300">{employee.employeeCode}</span>} />
+              <InfoRow label="Employee Code" value={<span className="font-mono text-violet-300">{employee.employeeCode}</span>} />
               <InfoRow label="Department" value={employee.departmentName} />
               <InfoRow label="Employment Type" value={getStatusLabel(employee.employmentType)} />
               <InfoRow label="Joining Date" value={formatDate(employee.joiningDate)} />

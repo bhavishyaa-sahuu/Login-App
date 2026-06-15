@@ -86,16 +86,16 @@ INSERT INTO departments (id, name, code, description, location) VALUES
 ON CONFLICT (code) DO NOTHING;
 
 INSERT INTO users (id, email, password_hash, role_id, is_active, is_email_verified) VALUES
-  ('66666666-6666-6666-6666-666666666001', 'pranay@isoftzone.com', '$2a$12$b8Y5pEwzT6GelEVwwE5kMOiMlNgIJReSaGawcYNE/Nabl9cmuJnWm', (SELECT id FROM roles WHERE name = 'admin'), TRUE, TRUE),
-  ('66666666-6666-6666-6666-666666666002', 'rahul@isoftzone.com', '$2a$12$b8Y5pEwzT6GelEVwwE5kMOiMlNgIJReSaGawcYNE/Nabl9cmuJnWm', (SELECT id FROM roles WHERE name = 'manager'), TRUE, TRUE),
-  ('66666666-6666-6666-6666-666666666003', 'priya@isoftzone.com', '$2a$12$b8Y5pEwzT6GelEVwwE5kMOiMlNgIJReSaGawcYNE/Nabl9cmuJnWm', (SELECT id FROM roles WHERE name = 'hr'), TRUE, TRUE),
-  ('66666666-6666-6666-6666-666666666004', 'amit@isoftzone.com', '$2a$12$b8Y5pEwzT6GelEVwwE5kMOiMlNgIJReSaGawcYNE/Nabl9cmuJnWm', (SELECT id FROM roles WHERE name = 'employee'), TRUE, TRUE),
-  ('66666666-6666-6666-6666-666666666005', 'neha@isoftzone.com', '$2a$12$b8Y5pEwzT6GelEVwwE5kMOiMlNgIJReSaGawcYNE/Nabl9cmuJnWm', (SELECT id FROM roles WHERE name = 'employee'), TRUE, TRUE),
-  ('66666666-6666-6666-6666-666666666006', 'rohit@isoftzone.com', '$2a$12$b8Y5pEwzT6GelEVwwE5kMOiMlNgIJReSaGawcYNE/Nabl9cmuJnWm', (SELECT id FROM roles WHERE name = 'employee'), TRUE, TRUE),
-  ('66666666-6666-6666-6666-666666666007', 'anjali@isoftzone.com', '$2a$12$b8Y5pEwzT6GelEVwwE5kMOiMlNgIJReSaGawcYNE/Nabl9cmuJnWm', (SELECT id FROM roles WHERE name = 'employee'), TRUE, TRUE),
-  ('66666666-6666-6666-6666-666666666008', 'vikas@isoftzone.com', '$2a$12$b8Y5pEwzT6GelEVwwE5kMOiMlNgIJReSaGawcYNE/Nabl9cmuJnWm', (SELECT id FROM roles WHERE name = 'employee'), TRUE, TRUE),
-  ('66666666-6666-6666-6666-666666666009', 'pooja@isoftzone.com', '$2a$12$b8Y5pEwzT6GelEVwwE5kMOiMlNgIJReSaGawcYNE/Nabl9cmuJnWm', (SELECT id FROM roles WHERE name = 'employee'), TRUE, TRUE),
-  ('66666666-6666-6666-6666-666666666010', 'sandeep@isoftzone.com', '$2a$12$b8Y5pEwzT6GelEVwwE5kMOiMlNgIJReSaGawcYNE/Nabl9cmuJnWm', (SELECT id FROM roles WHERE name = 'employee'), TRUE, TRUE)
+  ('66666666-6666-6666-6666-666666666001', 'pranay@isoftzone.com', '$2a$12$5xmHEFd0skFfZjMnUIxODuzJevsLVFghVdpgoZHJMjRhBBGrkgI16', (SELECT id FROM roles WHERE name = 'admin'), TRUE, TRUE),
+  ('66666666-6666-6666-6666-666666666002', 'rahul@isoftzone.com', '$2a$12$5xmHEFd0skFfZjMnUIxODuzJevsLVFghVdpgoZHJMjRhBBGrkgI16', (SELECT id FROM roles WHERE name = 'manager'), TRUE, TRUE),
+  ('66666666-6666-6666-6666-666666666003', 'priya@isoftzone.com', '$2a$12$5xmHEFd0skFfZjMnUIxODuzJevsLVFghVdpgoZHJMjRhBBGrkgI16', (SELECT id FROM roles WHERE name = 'hr'), TRUE, TRUE),
+  ('66666666-6666-6666-6666-666666666004', 'amit@isoftzone.com', '$2a$12$5xmHEFd0skFfZjMnUIxODuzJevsLVFghVdpgoZHJMjRhBBGrkgI16', (SELECT id FROM roles WHERE name = 'employee'), TRUE, TRUE),
+  ('66666666-6666-6666-6666-666666666005', 'neha@isoftzone.com', '$2a$12$5xmHEFd0skFfZjMnUIxODuzJevsLVFghVdpgoZHJMjRhBBGrkgI16', (SELECT id FROM roles WHERE name = 'employee'), TRUE, TRUE),
+  ('66666666-6666-6666-6666-666666666006', 'rohit@isoftzone.com', '$2a$12$5xmHEFd0skFfZjMnUIxODuzJevsLVFghVdpgoZHJMjRhBBGrkgI16', (SELECT id FROM roles WHERE name = 'employee'), TRUE, TRUE),
+  ('66666666-6666-6666-6666-666666666007', 'anjali@isoftzone.com', '$2a$12$5xmHEFd0skFfZjMnUIxODuzJevsLVFghVdpgoZHJMjRhBBGrkgI16', (SELECT id FROM roles WHERE name = 'employee'), TRUE, TRUE),
+  ('66666666-6666-6666-6666-666666666008', 'vikas@isoftzone.com', '$2a$12$5xmHEFd0skFfZjMnUIxODuzJevsLVFghVdpgoZHJMjRhBBGrkgI16', (SELECT id FROM roles WHERE name = 'employee'), TRUE, TRUE),
+  ('66666666-6666-6666-6666-666666666009', 'pooja@isoftzone.com', '$2a$12$5xmHEFd0skFfZjMnUIxODuzJevsLVFghVdpgoZHJMjRhBBGrkgI16', (SELECT id FROM roles WHERE name = 'employee'), TRUE, TRUE),
+  ('66666666-6666-6666-6666-666666666010', 'sandeep@isoftzone.com', '$2a$12$5xmHEFd0skFfZjMnUIxODuzJevsLVFghVdpgoZHJMjRhBBGrkgI16', (SELECT id FROM roles WHERE name = 'employee'), TRUE, TRUE)
 ON CONFLICT (email) DO NOTHING;
 
 INSERT INTO employees (
